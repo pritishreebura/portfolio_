@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pritishree Bura — Website Designer and Frontend Developer Portfolio">
+<title>Pritishree Bura | Website Design & Development Portfolio</title>
+<style>
+:root{--navy:#14213d;--blue:#2563eb;--cyan:#38bdf8;--ink:#172033;--muted:#64748b;--bg:#f6f8fc;--white:#fff;--line:#e5eaf2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}.brand{font-weight:800;color:var(--navy);font-size:1.12rem}.brand span{color:var(--blue)}
+.navlinks{display:flex;gap:22px;font-size:.92rem;color:#475569}.navlinks a:hover{color:var(--blue)}
+.hero{background:linear-gradient(120deg,#101d38,#1d4ed8);color:white;padding:88px 0 82px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #ffffff30;border-radius:50%;right:-80px;top:-130px;box-shadow:0 0 0 45px #ffffff0b,0 0 0 90px #ffffff08}
+.eyebrow{color:#bfdbfe;text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:700}
+h1{font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.08;margin:14px 0 18px;max-width:780px}
+.hero p{font-size:1.12rem;color:#e2e8f0;max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 19px;border-radius:9px;font-weight:700;background:white;color:#17336b}.btn.outline{border:1px solid #ffffff90;color:white;background:transparent}
+section{padding:68px 0}.section-head{margin-bottom:28px}.section-head .eyebrow{color:var(--blue)}h2{font-size:2rem;color:var(--navy);margin:5px 0 8px}.intro{color:var(--muted);max-width:720px;margin:0}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:start}.panel,.card,.skill{background:white;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 8px 28px #14213d08}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{background:#f1f5ff;padding:16px;border-radius:12px}.fact strong{display:block;color:var(--navy)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill h3{margin:0 0 8px;color:var(--navy);font-size:1.02rem}.tags{display:flex;flex-wrap:wrap;gap:7px}.tag{font-size:.82rem;background:#eff6ff;color:#1e40af;padding:5px 9px;border-radius:99px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{padding:0;overflow:hidden}.project-top{height:145px;background:linear-gradient(135deg,#dbeafe,#bfdbfe);display:flex;align-items:center;justify-content:center;color:#1e3a8a;font-weight:800;font-size:1.5rem;text-align:center;padding:20px}.project-top.alt{background:linear-gradient(135deg,#e0e7ff,#c7d2fe);color:#312e81}.project-top.teal{background:linear-gradient(135deg,#ccfbf1,#99f6e4);color:#115e59}.project-top.purple{background:linear-gradient(135deg,#f3e8ff,#ddd6fe);color:#5b21b6}
+.card-body{padding:22px}.card h3{margin:0 0 8px;color:var(--navy)}.card p{color:var(--muted);margin:0 0 14px}.stack{font-size:.82rem;color:#1d4ed8;font-weight:700}
+.timeline{border-left:3px solid #bfdbfe;padding-left:22px}.timeline h3{margin:0;color:var(--navy)}.timeline .meta{color:var(--blue);font-size:.9rem;font-weight:700}.timeline p{color:var(--muted);margin:8px 0 0}
+.contact{background:var(--navy);color:white;border-radius:20px;padding:34px}.contact h2{color:white}.contact p{color:#cbd5e1}.contact a{color:#bfdbfe;text-decoration:underline}
+footer{text-align:center;color:var(--muted);padding:26px 0;font-size:.88rem}
+@media(max-width:760px){.navlinks{gap:10px;font-size:.8rem}.about,.skills,.projects{grid-template-columns:1fr}.hero{padding:65px 0}.facts{grid-template-columns:1fr 1fr}section{padding:52px 0}}
+@media(max-width:480px){.navlinks a:nth-child(2){display:none}.facts{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">PRITISHREE<span>.</span></a>
+<div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="eyebrow">Website Design · Frontend Development</div>
+<h1>Hi, I'm Pritishree Bura.</h1>
+<p>B.Sc. Information Technology graduate interested in creating attractive, user-friendly websites and building practical solutions with web technologies.</p>
+<div class="actions"><a class="btn" href="#projects">Explore my projects</a></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<div class="section-head"><div class="eyebrow">A little about me</div><h2>About Me</h2></div>
+<div class="about">
+<div class="panel"><p>I have a technical background with knowledge of HTML, CSS, JavaScript, PHP, Python, SQL, MySQL and WordPress. During my internship at NanoWinTech Institute as a Frontend Developer, I worked on web-based modules such as Student Admission, Student Management, HR and Registration Systems.</p><p>Apart from my internship, I have worked on projects including an AI Resume Analyzer, an e-commerce website, a Student Management System and a business website called TechNova Digital Solutions using WordPress. I am a quick learner and eager to improve my skills through practical work and collaboration.</p></div>
+<div class="facts"><div class="fact"><strong>Education</strong><span>B.Sc. Information Technology</span></div><div class="fact"><strong>Focus</strong><span>Website design & development</span></div><div class="fact"><strong>Internship</strong><span>Frontend Developer</span></div><div class="fact"><strong>Approach</strong><span>Curious and ready to learn</span></div></div>
+</div></div></section>
+
+<section id="skills" style="background:#eef2f9"><div class="wrap">
+<div class="section-head"><div class="eyebrow">What I work with</div><h2>Skills</h2><p class="intro">A selection of technologies and tools I have studied or used in projects.</p></div>
+<div class="skills">
+<div class="skill"><h3>Frontend</h3><div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Responsive Design</span></div></div>
+<div class="skill"><h3>CMS & Design</h3><div class="tags"><span class="tag">WordPress</span><span class="tag">Elementor</span><span class="tag">Gutenberg</span><span class="tag">Website Customisation</span></div></div>
+<div class="skill"><h3>Programming & Database</h3><div class="tags"><span class="tag">PHP</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">MySQL</span></div></div>
+</div></div></section>
+
+<section id="projects"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects</h2><p class="intro">Academic, internship and personal projects that helped me practise web development and website creation.</p></div>
+<div class="projects">
+<article class="card"><div class="project-top">TechNova Digital Solutions</div><div class="card-body"><h3>Business Website</h3><p>A business website created with WordPress. I used Elementor and Gutenberg to build and customise sections such as Home, Our Services, Why Choose Us and Contact Us.</p><div class="stack">WordPress · Elementor · Gutenberg</div></div></article>
+<article class="card"><div class="project-top alt">Student Management System</div><div class="card-body"><h3>Student Management System</h3><p>A web-based project designed to manage student information, with features for adding, viewing, updating and deleting student records.</p><div class="stack">HTML · CSS · JavaScript · PHP · SQL</div></div></article>
+<article class="card"><div class="project-top teal">AI Resume Analyzer</div><div class="card-body"><h3>AI Resume Analyzer</h3><p>A project focused on analysing resumes and presenting an ATS-style score and skills information for selected job roles.</p><div class="stack">Project portfolio item</div></div></article>
+<article class="card"><div class="project-top purple">E-commerce Website</div><div class="card-body"><h3>E-commerce Website</h3><p>An Amazon-inspired e-commerce website project created to practise website layouts and frontend development concepts.</p><div class="stack">Frontend Development</div></div></article>
+</div></div></section>
+
+<section id="experience" style="background:#eef2f9"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Experience</div><h2>Internship</h2></div>
+<div class="panel timeline"><div class="meta">September – October 2025</div><h3>Frontend Developer Intern · NanoWinTech Institute</h3><p>Worked on web-based modules including Student Admission, Student Management, HR and Registration Systems. Gained practical exposure to frontend development and working on functional website modules.</p></div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="contact">
+<div class="eyebrow">Let's connect</div><h2>Thank you for visiting!</h2>
+<p>I am interested in entry-level opportunities in website designing and frontend development. I would be happy to discuss my projects and learning experience.</p>
+<p><strong>GitHub:</strong> <a href="https://github.com/pritishreebura" target="_blank" rel="noopener">github.com/pritishreebura</a></p>
+<p><strong>Existing portfolio:</strong> <a href="https://pritishreebura.github.io/portfolio/" target="_blank" rel="noopener">pritishreebura.github.io/portfolio</a></p>
+</div></div></section>
+</main>
+<footer>© 2026 Pritishree Bura · Website Design & Development Portfolio</footer>
+</body></html>
